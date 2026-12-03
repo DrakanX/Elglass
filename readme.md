@@ -94,3 +94,7 @@ Run the Elglass AppImage file.
 Games running in exclusive full-screen mode and windows protected by DRM cannot be
 captured by Windows, so the capture comes out black. Capture the surrounding region
 instead.
+
+# LICENSE
+- Program license [LICENSE.md](https://github.com/DrakanX/Elglass/blob/main/LICENSE.md)
+- Other licenses [THIRD_PARTY_LICENSES.md](https://github.com/DrakanX/Elglass/blob/main/THIRD_PARTY_LICENSES.md)
