@@ -16,7 +16,7 @@ executable on Windows**. There is no need to compile anything or install develop
 tools.
 
 ### in another language
-- Guide https://github.com/DrakanX/Elglass/blob/main/readm-pt-BR.md
+- Guide [readm-pt-BR.md ](https://github.com/DrakanX/Elglass/blob/main/readm-pt-BR.md)
 
 ## Features
 
