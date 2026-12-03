@@ -15,6 +15,9 @@ It is distributed ready to use: **AppImage on Linux** and an **installer with an
 executable on Windows**. There is no need to compile anything or install development
 tools.
 
+### in another language
+- Guide https://github.com/DrakanX/Elglass/blob/main/readm-pt-BR.md
+
 ## Features
 
 ### Capture and translation
