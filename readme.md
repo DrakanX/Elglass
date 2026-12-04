@@ -25,6 +25,8 @@ tools.
 - Capture an area of the screen with a global shortcut.
 - Repeat the last selected area.
 - Automatic region with continuous translation.
+- Auto-translation area outlined on screen, with separate show and edit.
+- Pause and resume auto-translation with a shortcut.
 - Result in a floating balloon or over the original image.
 - Option to show the original text alongside the translation.
 - Clipboard translation.
@@ -56,6 +58,7 @@ tools.
 - 21 visual themes.
 - Interface in three languages.
 - System tray icon.
+- Start with the system.
 - Configurable shortcuts.
 - Master switch to turn captures and narration on and off.
 - Commands to integrate Elglass with desktop shortcuts.
