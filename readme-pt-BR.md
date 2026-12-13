@@ -51,7 +51,6 @@ no Windows**. Não é necessário compilar nem instalar ferramentas de desenvolv
 ### Interface
 
 - Janela de configuração organizada por seções.
-- 21 temas visuais.
 - Interface em três idiomas.
 - Ícone na bandeja do sistema.
 - Início automático junto com o sistema.
