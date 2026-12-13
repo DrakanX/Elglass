@@ -55,7 +55,6 @@ tools.
 ### Interface
 
 - Settings window organized by sections.
-- 21 visual themes.
 - Interface in three languages.
 - System tray icon.
 - Start with the system.
