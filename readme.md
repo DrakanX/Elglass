@@ -1,5 +1,8 @@
 # Elglass
 
+### in another language
+- Guide [readme-pt-BR.md ](https://github.com/DrakanX/Elglass/blob/main/readme-pt-BR.md)
+
 Elglass is an app for **Linux and Windows** that translates the text on your screen
 without interrupting what you are doing. You press a shortcut, select the desired area,
 and the program recognizes the text, translates it and shows the result in a floating
@@ -100,3 +103,7 @@ Run the Elglass AppImage file.
 Games running in exclusive full-screen mode and windows protected by DRM cannot be
 captured by Windows, so the capture comes out black. Capture the surrounding region
 instead.
+
+# LICENSE
+- Program license [LICENSE.md](https://github.com/DrakanX/Elglass/blob/main/LICENSE.md)
+- Other licenses [THIRD_PARTY_LICENSES.md](https://github.com/DrakanX/Elglass/blob/main/THIRD_PARTY_LICENSES.md)
