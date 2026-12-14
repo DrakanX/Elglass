@@ -15,9 +15,6 @@ It is distributed ready to use: **AppImage on Linux** and an **installer with an
 executable on Windows**. There is no need to compile anything or install development
 tools.
 
-### in another language
-- Guide [readme-pt-BR.md ](https://github.com/DrakanX/Elglass/blob/main/readme-pt-BR.md)
-
 ## Features
 
 ### Capture and translation
@@ -50,11 +47,18 @@ tools.
 - Text-to-speech with a high-quality cloud AI voice.
 - Choice of voice, speed and volume.
 - Voice translation with a microphone and push-to-talk.
+- Choice of two voice recognition engines: Google (default, needs no key) and Gemini 3.5
+  Transcribe Live (needs a key from Google AI Studio).
+- Microphone indicator that shows when Elglass is listening and when your voice is being
+  detected.
+- Noise rejection with Silero VAD: background noise is not mistaken for speech, and the
+  phrase ends when you stop talking.
 - Option to narrate the translation or the original text.
 
 ### Interface
 
 - Settings window organized by sections.
+- 2 visual themes: white and black.
 - Interface in three languages.
 - System tray icon.
 - Start with the system.
@@ -96,7 +100,3 @@ Run the Elglass AppImage file.
 Games running in exclusive full-screen mode and windows protected by DRM cannot be
 captured by Windows, so the capture comes out black. Capture the surrounding region
 instead.
-
-# LICENSE
-- Program license [LICENSE.md](https://github.com/DrakanX/Elglass/blob/main/LICENSE.md)
-- Other licenses [THIRD_PARTY_LICENSES.md](https://github.com/DrakanX/Elglass/blob/main/THIRD_PARTY_LICENSES.md)

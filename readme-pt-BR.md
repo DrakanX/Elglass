@@ -46,11 +46,18 @@ no Windows**. Não é necessário compilar nem instalar ferramentas de desenvolv
 - Conversão de texto em fala com voz de IA em nuvem de alta qualidade.
 - Escolha de voz, velocidade e volume.
 - Tradução por voz com microfone e push-to-talk.
+- Escolha entre dois motores de reconhecimento de voz: Google (padrão, não precisa de
+  chave) e Gemini 3.5 Transcribe Live (precisa de uma chave do Google AI Studio).
+- Indicador de microfone mostrando quando o Elglass está ouvindo e quando sua voz é
+  detectada.
+- Descarte de ruído com Silero VAD: ruído de fundo não é confundido com fala, e a frase
+  termina quando você para de falar.
 - Opção de narrar a tradução ou o texto original.
 
 ### Interface
 
 - Janela de configuração organizada por seções.
+- 2 temas visuais: branco e preto.
 - Interface em três idiomas.
 - Ícone na bandeja do sistema.
 - Início automático junto com o sistema.
